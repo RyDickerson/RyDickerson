@@ -23,28 +23,27 @@ This profile is where I keep notes, decision write-ups and case studies from tha
 
 ## 🔧 What I'm working on now
 
-I'm the technical lead for migrating **3 million T-Mobile customers** from one billing system to another.
+I'm the technical lead for omnichannel billing capabilities behind high-volume customer activations.
 
-- Own the platform capability roadmap for Care, Retail, IVR, Web and partner channels through a single launch
-- Architected the system design for 28 domain applications
-- Delivered 52 omnichannel billing capabilities, with 300+ enterprise-scaled features deployed
-- Turn enterprise and retail sales requirements into roadmap commitments that power 123,000 customer activations a month
-- Write decision documents for senior executives and change-management governance committees
+- Own the platform capability roadmap for Care, Retail, IVR, Web and partner channels
+- Architected system design across domain applications
+- Hundreds of enterprise-scaled features deployed
+- Turn enterprise and retail sales requirements into roadmap commitments
+- Write decision documents for senior leaders
 
 ## 📈 Selected impact
 
 | Area | Result |
 | --- | --- |
-| AI products | **$164M** in revenue from real-time predictive models integrated with an interactive AI agent, powered by a decisioning engine, across IVR, digital ads and SMS |
-| AI portfolio | **557% ROI** by using data science to prioritize the highest-return AI use cases |
+| AI products | **Nine-figure revenue** from real-time predictive models integrated with an interactive AI agent, powered by a decisioning engine, across IVR, digital ads and SMS |
 | Experimentation | A/B tests on an integrated third-party AI that lifted customer adds **3% a year** |
-| Operations | **$250M** in operating-expense savings from auditing financial processes |
-| Automation | **37%** fewer manual back-office steps through RPA (Automation Anywhere, UiPath) |
-| Security | Zero-trust architecture for **218,000 employees** and **150 applications** |
+| Operations | **Nine-figure operating savings**, validated by Finance |
+| Automation | **37%** fewer manual back-office steps through RPA on leading automation platforms |
+| Security | **Company-wide** zero-trust architecture |
 
 ## 🧭 Areas of expertise
 
-- **Billing and monetization platforms:** subscription and omnichannel billing, platform migration, technical system design
+- **Billing and monetization platforms:** subscription and omnichannel billing, technical system design
 - **AI strategy and build vs. buy:** ran RFPs and proofs of concept with enterprise AI vendors against an internal build; AI/ML product integration, predictive modeling, LLMs and generative AI
 - **Product leadership:** managed a team of 12 Product Managers, CX Managers and Data Analysts as direct reports; roadmap and prioritization; executive decision memos
 - **Experimentation and analytics:** A/B testing, experiment design, success metrics, product analytics, Python
@@ -55,9 +54,9 @@ I'm the technical lead for migrating **3 million T-Mobile customers** from one b
 
 | Write-up | Topic | Link |
 | --- | --- | --- |
-| Migrating 3 million customers to a new billing system | Billing platform | _[link to come]_ |
+| Building billing capabilities across sales, care and partner channels | Billing platform | _[link to come]_ |
 | Turning predictive models into revenue | AI products | _[link to come]_ |
-| $250M in efficiencies, with people at the center | Automation | [Read on my site](https://ryan-dickerson.com/work/automation.html) |
+| Nine-figure efficiencies, with people at the center | Automation | [Read on my site](https://ryan-dickerson.com/work/automation.html) |
 | Zero-trust security for a whole company | Security platform | _[link to come]_ |
 
 ## 🤝 Get in touch
